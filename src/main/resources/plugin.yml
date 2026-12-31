@@ -1,0 +1,5 @@
+name: DolphinsWithGills
+version: '${project.version}'
+main: com.birdflop.dolphinswithgills.DolphinsWithGills
+api-version: 1.13
+authors: [ DrBot ]
