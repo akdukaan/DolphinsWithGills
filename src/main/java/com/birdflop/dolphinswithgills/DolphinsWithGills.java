@@ -10,6 +10,7 @@ public final class DolphinsWithGills extends JavaPlugin {
         getServer().getPluginManager().registerEvents(new OnEntityDamage(), this);
 
         new Metrics(this, 36390);
+        UpdateChecker.run(this, "dolphinswithgills");
     }
 
     @Override
