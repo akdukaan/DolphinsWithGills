@@ -1,5 +1,6 @@
 package com.birdflop.dolphinswithgills;
 
+import org.bstats.bukkit.Metrics;
 import org.bukkit.plugin.java.JavaPlugin;
 
 public final class DolphinsWithGills extends JavaPlugin {
@@ -8,6 +9,7 @@ public final class DolphinsWithGills extends JavaPlugin {
     public void onEnable() {
         getServer().getPluginManager().registerEvents(new OnEntityDamage(), this);
 
+        new Metrics(this, 36390);
     }
 
     @Override
